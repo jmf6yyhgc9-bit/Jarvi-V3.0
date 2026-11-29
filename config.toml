@@ -1,0 +1,8 @@
+[functions.jarvis-chat]
+verify_jwt = true
+
+[functions.jarvis-diagnostics]
+verify_jwt = true
+
+[functions.jarvis-settings]
+verify_jwt = true
